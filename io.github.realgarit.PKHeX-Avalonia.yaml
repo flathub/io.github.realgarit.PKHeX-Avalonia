@@ -39,15 +39,15 @@ modules:
     dotnet publish PKHeX.Avalonia/PKHeX.Avalonia.csproj \
       -c Release -r $RUNTIME --no-self-contained \
       -p:PublishSingleFile=false -p:NuGetAudit=false \
-      -p:SourceRevisionId=e8b7e8e1a94881918c415ae9ba1e14b048ac9b58 \
+      -p:SourceRevisionId=f0598db9d9d3d741ff21ad3ee0976c3e0f335bde \
       --source ./nuget-sources \
       --source /usr/lib/sdk/dotnet10/nuget/packages \
       -o /app/lib/pkhex-avalonia
   - sed -i '/^appstreamcli validate --no-net /d' packaging/flatpak/install-assets.sh
-  - bash packaging/flatpak/install-assets.sh 1.102.0 e8b7e8e1a94881918c415ae9ba1e14b048ac9b58 2026-11-30
+  - bash packaging/flatpak/install-assets.sh 1.102.1 f0598db9d9d3d741ff21ad3ee0976c3e0f335bde 2026-12-01
   sources:
   - type: archive
-    url: https://github.com/realgarit/PKHeX-Avalonia/archive/refs/tags/v1.102.0.tar.gz
-    sha256: a892f8f20d3b8f4af416ed5c5d54d29aaf5aeeb7a9d37844b20107200e127178
+    url: https://github.com/realgarit/PKHeX-Avalonia/archive/refs/tags/v1.102.1.tar.gz
+    sha256: 5ac1431122cc65b7513916aee3b22a6fc839bfc93dcea2cbd2aa0fec60a4c976
     strip-components: 1
   - nuget-sources.json
